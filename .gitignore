@@ -1,0 +1,14 @@
+# Python bytecode caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# makepkg packaging directories and build archives
+pkg/
+src/
+*.pkg.tar.zst
+
+# Local persistent system tokens or custom credentials
+token.json
+client_secrets.json

@@ -1,0 +1,16 @@
+[Desktop Entry]
+Categories=Network;InstantMessaging;
+Comment[en_US]=Lightweight unified wrapper for Google Chat and Messages built with Antigravity.
+Comment=Lightweight unified wrapper for Google Chat and Messages built with Antigravity.
+Exec=anti-comms
+GenericName[en_US]=Chat & Messages
+GenericName=Chat & Messages
+Icon=anti-comms
+Name[en_US]=Anti Comms
+Name=Anti Comms
+StartupNotify=true
+StartupWMClass=anti-comms
+Terminal=false
+Type=Application
+Version=1.0
+X-KDE-SubstituteUID=false
